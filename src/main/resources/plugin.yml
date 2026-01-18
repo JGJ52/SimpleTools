@@ -1,0 +1,15 @@
+name: SimpleTools
+version: '1.0'
+main: hu.jgj52.simpleTools.SimpleTools
+api-version: '1.21'
+authors: [ JGJ52 ]
+commands:
+  fly:
+    description: Fly
+    permission: simpletools.command.fly
+  god:
+    description: God
+    permission: simpletools.command.god
+  spawn:
+    description: Spawn
+    permission: simpletools.command.spawn
